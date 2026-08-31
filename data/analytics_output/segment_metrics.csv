@@ -1,0 +1,4 @@
+segment,users,ratings,avg_rating,avg_minutes_watched,completion_rate
+Casual,511,9486,3.35,140.1,58.1
+Power,160,8169,3.46,138.9,58.3
+Regular,329,10786,3.39,140.3,58.0
